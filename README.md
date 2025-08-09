@@ -1,9 +1,3 @@
-Of course. Here is a much clearer and more professional version of those build instructions for your `README.md` file.
-
-This improved version corrects the path to the executable, uses modern CMake commands, and provides clear instructions for both the initial setup and subsequent builds.
-
------
-
 # Building and Running
 
 Follow these steps to compile and run the project from your terminal.
@@ -42,5 +36,5 @@ This command is a platform-agnostic way to build the project and is preferred ov
 The final executable will be located in a subdirectory inside `build` that matches the source structure.
 
 ```bash
-./src/SDL3Trial
+./build/SDL3Starter
 ```
